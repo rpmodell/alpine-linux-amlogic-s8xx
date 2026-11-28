@@ -1,0 +1,4 @@
+*.img
+gcc-*/
+dl/
+build/
